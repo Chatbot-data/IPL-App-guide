@@ -1,0 +1,12 @@
+{
+  "name": "ipl-chatbot-app-guide",
+  "version": "1.0.0",
+  "description": "The IPL Data-Query Chatbot's code in HTML and a guide to turning it into an app (Tailwind CSS)",
+  "scripts": {
+    "build": "tailwindcss -i ./input.css -o ./output.css --minify",
+    "dev": "tailwindcss -i ./input.css -o ./output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
